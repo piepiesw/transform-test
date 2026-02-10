@@ -1,0 +1,37 @@
+{
+  "todos": [
+    {
+      "id": "1770700482579",
+      "title": "AWS Transform Custom 테스트",
+      "duration": 120,
+      "deadline": "2026-02-11",
+      "priority": "urgent",
+      "status": "scheduled",
+      "createdAt": "2026-02-10T05:14:42.579Z",
+      "scheduledStart": "2026-02-10T14:30:00+09:00",
+      "scheduledEnd": "2026-02-10T16:30:00+09:00"
+    },
+    {
+      "id": "1770708601883",
+      "title": "AI/ML Infra Track Study",
+      "duration": 180,
+      "deadline": "2026-02-17",
+      "priority": "normal",
+      "status": "scheduled",
+      "createdAt": "2026-02-10T07:30:01.883Z",
+      "scheduledStart": "2026-02-11T09:00:00+09:00",
+      "scheduledEnd": "2026-02-11T12:00:00+09:00"
+    },
+    {
+      "id": "1770709439081",
+      "title": "Eximbay Follow up",
+      "duration": 30,
+      "deadline": "2026-02-17",
+      "priority": "normal",
+      "status": "scheduled",
+      "createdAt": "2026-02-10T07:43:59.081Z",
+      "scheduledStart": "2026-02-10T17:00:00+09:00",
+      "scheduledEnd": "2026-02-10T17:30:00+09:00"
+    }
+  ]
+}
