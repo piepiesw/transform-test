@@ -2,4 +2,7 @@ node_modules/
 .DS_Store
 *.log
 todos.json
+__pycache__/
+*.pyc
+.env
 

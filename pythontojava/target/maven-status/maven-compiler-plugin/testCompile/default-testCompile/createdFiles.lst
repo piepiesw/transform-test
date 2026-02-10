@@ -1,0 +1,6 @@
+com/slowpoke/todo/controller/CalendarControllerTest.class
+com/slowpoke/todo/controller/ScheduleControllerTest.class
+com/slowpoke/todo/service/McpClientServiceTest.class
+com/slowpoke/todo/service/TodoServiceTest.class
+com/slowpoke/todo/controller/TodoControllerTest.class
+com/slowpoke/todo/service/BedrockServiceTest.class

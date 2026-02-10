@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dunno Wat To-Do 🐚</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="slowpoke-icon">
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/79.png" alt="Slowpoke" style="width: 200px; height: 200px;">
+      </div>
+      <h1>Dunno Wat To-Do</h1>
+      <p class="subtitle">천천히... 하지만 확실하게... 🌊</p>
+    </header>
+
+    <div class="add-task-section">
+      <h2>✏️ 새로운 할 일</h2>
+      <form id="taskForm">
+        <input type="text" id="title" placeholder="할 일 제목" required>
+        
+        <div class="form-row">
+          <select id="duration" required>
+            <option value="">소요시간 선택</option>
+            <option value="15">15분</option>
+            <option value="30">30분</option>
+            <option value="45">45분</option>
+            <option value="60">1시간</option>
+            <option value="120">2시간</option>
+            <option value="180">3시간</option>
+          </select>
+          <input type="date" id="deadline" required>
+        </div>
+        
+        <div class="deadline-shortcuts">
+          <button type="button" onclick="setDeadline(1)">1일 이내</button>
+          <button type="button" onclick="setDeadline(3)">3일 이내</button>
+          <button type="button" onclick="setDeadline(7)">1주일 이내</button>
+        </div>
+        
+        <select id="priority" required>
+          <option value="">우선순위 선택</option>
+          <option value="urgent">긴급</option>
+          <option value="high">높음</option>
+          <option value="normal">보통</option>
+          <option value="low">낮음</option>
+        </select>
+        
+        <button type="submit">할 일 추가</button>
+      </form>
+    </div>
+
+    <div id="recommendations" class="recommendations hidden"></div>
+
+    <div class="tasks-section">
+      <h2>🐚 할 일 목록</h2>
+      <div id="taskList"></div>
+    </div>
+
+    <div class="calendar-section">
+      <h2>📅 내 캘린더</h2>
+      <div id="calendarView"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
